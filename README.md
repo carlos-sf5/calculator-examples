@@ -7,6 +7,7 @@ Everything the calculator example of [LINEA](https://github.com/lbdudc/linea) is
 | Metamodel | What it describes |
 |---|---|
 | [`common`](metamodels/common) | Shared terminals and data types (a library: it has no entry rule) |
+| [`basic`](metamodels/basic) | The product's name, version, SRID, languages, package, database and deployment settings; `basic-module` reads its name and version |
 | [`featuremodel`](metamodels/featuremodel) | Feature model of an SPL and the feature selection of its products: every line has it |
 
 They are the same as in [linea-metamodels](https://github.com/lbdudc/linea-metamodels), with the same versions: publishing this folder where those are already published leaves them alone.
@@ -15,7 +16,7 @@ They are the same as in [linea-metamodels](https://github.com/lbdudc/linea-metam
 
 | Module | What it gives | Needs |
 |---|---|---|
-| [`basic-module`](modules/basic-module) | The calculator every product is: display, numeric keyboard, clear, and the REST service that the operations fill in | |
+| [`basic-module`](modules/basic-module) | The calculator every product is: display, numeric keyboard, clear, and the REST service that the operations fill in | metamodel `basic` |
 | [`basic-operations-module`](modules/basic-operations-module) | The basic operations: add, subtract and multiply | `basic-module` |
 | [`capabilities-module`](modules/capabilities-module) | The capabilities of the calculator: decimal numbers | `basic-module` |
 | [`advanced-operations-module`](modules/advanced-operations-module) | The advanced operations: divide, power and square root; divide and square root need decimal numbers | `basic-module`, `capabilities-module` |
