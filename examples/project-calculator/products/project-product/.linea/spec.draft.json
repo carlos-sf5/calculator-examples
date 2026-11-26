@@ -1,0 +1,24 @@
+{
+  "spec": {
+    "basicData": {
+      "name": "project-product",
+      "version": "0.0.0"
+    },
+    "dataModel": {
+      "cells": []
+    },
+    "features": [
+      "ProjectCalculator",
+      "base",
+      "operations",
+      "add",
+      "subtract",
+      "multiply"
+    ],
+    "statics": [],
+    "sensor": {
+      "dsl": "",
+      "parsed": null
+    }
+  }
+}

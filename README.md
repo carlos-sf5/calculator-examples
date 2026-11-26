@@ -21,6 +21,10 @@ They are the same as in [linea-metamodels](https://github.com/lbdudc/linea-metam
 | [`capabilities-module`](modules/capabilities-module) | The capabilities of the calculator: decimal numbers | `basic-module` |
 | [`advanced-operations-module`](modules/advanced-operations-module) | The advanced operations: divide, power and square root; divide and square root need decimal numbers | `basic-module`, `capabilities-module` |
 
+## Examples
+
+[`examples/`](examples) holds a line of each kind (plain, project and modular), each with a product, made of these packages.
+
 ## Publishing
 
 LINEA reads every package from a repository of its own, with the topic `linea-metamodel` or `linea-module` and a tag `vX.Y.Z` per version. This repository is where they are written; `publish-registry.mjs` of the LINEA server makes those repositories from it. With this repository next to `linea`:
@@ -34,5 +38,7 @@ GITHUB_TOKEN=<token with repo scope> node scripts/publish-registry.mjs --host gi
 On GitHub every package is a repository of the owner (`<owner>/basic-module`, `<owner>/featuremodel`...). Start the LINEA server with `LINEA_REGISTRY=github:<owner>/linea-registry` and `LINEA_FEATURE_METAMODEL=github:<owner>/featuremodel`.
 
 On GitLab: `GITLAB_URL=… GITLAB_TOKEN=… node scripts/publish-registry.mjs --group <group> --dir ../../../calculator-examples --registry gitlab:<group>/index`, which makes `<group>/metamodels/<name>` and `<group>/modules/<name>`.
+
+The same command then publishes the [examples](examples): a repository for each line and each product, which LINEA lists when it is opened.
 
 To publish a new version, raise `version` in the package's manifest and run it again: versions already tagged are left alone.

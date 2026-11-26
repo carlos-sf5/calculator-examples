@@ -1,0 +1,40 @@
+{
+  "lockVersion": 1,
+  "packages": {
+    "github:carlos-sf5/advanced-operations-module": {
+      "kind": "module",
+      "version": "0.1.1",
+      "revision": "6709c324d2d56f7505db26ddb80f5b4226bcdac5"
+    },
+    "github:carlos-sf5/basic": {
+      "kind": "metamodel",
+      "version": "3.0.0",
+      "revision": "29cde467d2725b7600bdc8765ec979435a859ddc"
+    },
+    "github:carlos-sf5/basic-module": {
+      "kind": "module",
+      "version": "0.2.0",
+      "revision": "4d9895296e767bfcdddc40c66404958e3de69715"
+    },
+    "github:carlos-sf5/basic-operations-module": {
+      "kind": "module",
+      "version": "0.1.1",
+      "revision": "e65cccc174e906ee6b9653dbbfacc79efb7965e0"
+    },
+    "github:carlos-sf5/capabilities-module": {
+      "kind": "module",
+      "version": "0.1.1",
+      "revision": "f5918bbba74d01cadc8b1cb02f0a5ae8e498d748"
+    },
+    "github:carlos-sf5/common": {
+      "kind": "metamodel",
+      "version": "1.1.0",
+      "revision": "b2b258b85848a149cd1000c5c01eb2d9aceb3c6d"
+    },
+    "github:carlos-sf5/featuremodel": {
+      "kind": "metamodel",
+      "version": "1.0.0",
+      "revision": "595987df2a7c1bc39bfd1ef0ba84ed61fd124206"
+    }
+  }
+}

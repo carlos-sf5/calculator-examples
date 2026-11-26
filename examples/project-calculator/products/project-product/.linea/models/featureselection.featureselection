@@ -1,0 +1,8 @@
+selection of ProjectCalculator {
+  select ProjectCalculator
+  select base
+  select operations
+  select add
+  select subtract
+  select multiply
+}

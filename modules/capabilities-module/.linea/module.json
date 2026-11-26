@@ -1,10 +1,10 @@
 {
   "name": "capabilities-module",
-  "version": "0.1.0",
+  "version": "0.1.1",
   "description": "The capabilities of the calculator: decimal numbers",
   "requires": {
     "modules": {
-      "../basic-module": "^0.1.0"
+      "../basic-module": "^0.2.0"
     },
     "metamodels": {}
   },

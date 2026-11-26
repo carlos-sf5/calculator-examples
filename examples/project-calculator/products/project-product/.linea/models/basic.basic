@@ -1,0 +1,4 @@
+basic "Project calculator"
+  version "0.1.0"
+  languages en, es, gl
+  package projectcalculator group "es.udc.lbd"

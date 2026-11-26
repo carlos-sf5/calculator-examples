@@ -1,0 +1,10 @@
+{
+  "name": "project-calculator",
+  "version": "1.0.0",
+  "kind": "project",
+  "metamodels": {
+    "github:carlos-sf5/basic": "^3.0.0",
+    "github:carlos-sf5/featuremodel": "^1.0.0"
+  },
+  "modules": {}
+}

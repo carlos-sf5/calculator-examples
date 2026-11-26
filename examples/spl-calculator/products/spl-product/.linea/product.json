@@ -1,0 +1,8 @@
+{
+  "version": "0.0.0",
+  "modules": {},
+  "models": {
+    "common": "1.1.0",
+    "featuremodel": "1.0.0"
+  }
+}

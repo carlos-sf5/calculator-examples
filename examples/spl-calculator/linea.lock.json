@@ -1,0 +1,15 @@
+{
+  "lockVersion": 1,
+  "packages": {
+    "github:carlos-sf5/common": {
+      "kind": "metamodel",
+      "version": "1.1.0",
+      "revision": "b2b258b85848a149cd1000c5c01eb2d9aceb3c6d"
+    },
+    "github:carlos-sf5/featuremodel": {
+      "kind": "metamodel",
+      "version": "1.0.0",
+      "revision": "595987df2a7c1bc39bfd1ef0ba84ed61fd124206"
+    }
+  }
+}
