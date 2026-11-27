@@ -1,6 +1,6 @@
 {
   "name": "basic-operations-module",
-  "version": "0.1.1",
+  "version": "0.1.2",
   "description": "The basic operations of the calculator: add, subtract and multiply",
   "requires": {
     "modules": {

@@ -39,6 +39,6 @@ On GitHub every package is a repository of the owner (`<owner>/basic-module`, `<
 
 On GitLab: `GITLAB_URL=… GITLAB_TOKEN=… node scripts/publish-registry.mjs --group <group> --dir ../../../calculator-examples --registry gitlab:<group>/index`, which makes `<group>/metamodels/<name>` and `<group>/modules/<name>`.
 
-The same command then publishes the [examples](examples): a repository for each line and each product, which LINEA lists when it is opened.
+The same command then publishes the [examples](examples): a repository for each line and each product, which LINEA lists when it is opened. A LINEA on the `local` git host does all of it when it starts: `REGISTRY_DIR=<this repository> LINEA_REGISTRY=local:registry/index`, and the examples go into the group `examples`.
 
 To publish a new version, raise `version` in the package's manifest and run it again: versions already tagged are left alone.
